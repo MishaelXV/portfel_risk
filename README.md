@@ -20,7 +20,6 @@
 ├── backtesting.py          # Этап 7: rolling backtesting VaR за 2025 год
 ├── data_quality_audit.py   # Аудит качества данных (опционально, после main.py)
 ├── shock_2022_plot.py      # Презентационный график рыночного шока 2022 года
-├── make_presentation.py    # Генерация итоговой презентации PowerPoint (после всех этапов)
 ├── requirements.txt        # Зависимости проекта
 │
 ├── data/                   # Данные и загрузчики
@@ -76,7 +75,6 @@ python backtesting.py       # Этап 7: backtesting
 # Дополнительно
 python data_quality_audit.py  # Аудит качества данных (после main.py)
 python shock_2022_plot.py     # График шока 2022
-python make_presentation.py   # Генерация PowerPoint (после всех этапов)
 ```
 
 `main.py` загружает данные из внешних источников (MOEX, Yahoo Finance, API ЦБ РФ), остальные этапы работают с локальными CSV и сохраняют результаты в `data/processed/` и `reports/`.
