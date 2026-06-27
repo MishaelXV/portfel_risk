@@ -1,0 +1,5 @@
+portfolio,test,statistic,pvalue,reject_5pct,conclusion
+Full,Kupiec POF,5.1056,0.0238,True,ОТВЕРГАЕТСЯ (α=5%)
+Stocks,Kupiec POF,1.2251,0.2684,False,ПРИНИМАЕТСЯ (α=5%)
+Bonds,Kupiec POF,0.7215,0.3956,False,ПРИНИМАЕТСЯ (α=5%)
+FX,Kupiec POF,5.1056,0.0238,True,ОТВЕРГАЕТСЯ (α=5%)

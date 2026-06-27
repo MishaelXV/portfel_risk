@@ -1,0 +1,20 @@
+# Данные с MOEX ISS (обёртка над REST API, обходит пагинацию автоматически)
+apimoex>=1.3.0
+
+# Данные Yahoo Finance (Brent BZ=F)
+yfinance>=0.2.40
+
+# Базовые вычисления и анализ данных
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+statsmodels>=0.14.0
+
+# Визуализация
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# HTTP и парсинг
+requests>=2.31.0
+lxml>=4.9.0        # нужен для pandas.read_html() (парсинг HTML ЦБ РФ)

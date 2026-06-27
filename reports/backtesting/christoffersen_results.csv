@@ -1,0 +1,5 @@
+portfolio,test,statistic,pvalue,reject_5pct,conclusion
+Full,Christoffersen Independence,-0.0,1.0,False,ПРИНИМАЕТСЯ — нарушения независимы (α=5%)
+Stocks,Christoffersen Independence,0.0079,0.929,False,ПРИНИМАЕТСЯ — нарушения независимы (α=5%)
+Bonds,Christoffersen Independence,0.1285,0.72,False,ПРИНИМАЕТСЯ — нарушения независимы (α=5%)
+FX,Christoffersen Independence,-0.0,1.0,False,ПРИНИМАЕТСЯ — нарушения независимы (α=5%)

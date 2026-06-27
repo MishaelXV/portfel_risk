@@ -1,0 +1,2 @@
+portfolio,T,violations,expected,kupiec_stat,kupiec_pval,kupiec_reject,chr_stat,chr_pval,chr_reject,ht_stat,ht_pval,ht_reject
+Full,254,0,2.54,5.1056,0.0238,True,-0.0,1.0,False,-1.5628,0.1181,False

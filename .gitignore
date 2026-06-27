@@ -1,0 +1,22 @@
+# Загруженные данные — не коммитить (большие файлы, легко перегенерировать)
+data/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv_presentation/
+venv/
+.env
+
+# Matplotlib config cache
+.mplconfig/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp

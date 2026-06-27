@@ -1,0 +1,5 @@
+portfolio,test,statistic,pvalue,reject_5pct,conclusion
+Full,Hurlin-Tokpavi HAC,-1.5628,0.1181,False,ПРИНИМАЕТСЯ (α=5%)
+Stocks,Hurlin-Tokpavi HAC,-0.9662,0.334,False,ПРИНИМАЕТСЯ (α=5%)
+Bonds,Hurlin-Tokpavi HAC,0.9093,0.3632,False,ПРИНИМАЕТСЯ (α=5%)
+FX,Hurlin-Tokpavi HAC,-1.5628,0.1181,False,ПРИНИМАЕТСЯ (α=5%)

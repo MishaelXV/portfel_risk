@@ -1,0 +1,4 @@
+portfolio,T,violations,expected,kupiec_stat,kupiec_pval,kupiec_reject,chr_stat,chr_pval,chr_reject,ht_stat,ht_pval,ht_reject
+Stocks,254,1,2.54,1.2251,0.2684,False,0.0079,0.929,False,-0.9662,0.334,False
+Bonds,254,4,2.54,0.7215,0.3956,False,0.1285,0.72,False,0.9093,0.3632,False
+FX,254,0,2.54,5.1056,0.0238,True,-0.0,1.0,False,-1.5628,0.1181,False

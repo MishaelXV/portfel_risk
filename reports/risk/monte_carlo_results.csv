@@ -1,0 +1,8 @@
+parameter,value
+risk_date,2025-12-02
+portfolio_date,2025-12-01
+n_scenarios,10000
+seed,42
+portfolio_value_rub,259998313.75
+horizon_1d_days,1
+horizon_10d_days,10
